@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Areeba ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;text-align:center;overflow-x:hidden}
+.hero{padding:70px 20px}
+.btn{background:white;color:#ff4f81;padding:12px 22px;border:none;border-radius:25px;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;padding:20px}
+.card{background:rgba(255,255,255,.15);padding:10px;border-radius:15px}
+img{width:100%;border-radius:12px}
+.message{max-width:800px;margin:auto;padding:20px}
+.heart{position:fixed;top:-10px;font-size:20px;animation:fall 8s linear infinite}
+@keyframes fall{to{transform:translateY(110vh)}}
+.final{font-size:1.4rem;padding:30px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<h1>🎂 Happy Birthday Areeba 🎂</h1>
+<p>Aaj ka din sirf tumhare liye hai ❤️</p>
+<button class="btn" onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">Open Surprise ✨</button>
+</div>
+
+<div id="gallery" class="gallery">
+<div class="card"><img src="photo1.jpg"><p>That smile can brighten anyone's day ❤️✨</p></div>
+<div class="card"><img src="photo2.jpg"><p>Elegance and beauty in one frame 🌸</p></div>
+<div class="card"><img src="photo3.jpg"><p>A beautiful heart makes a beautiful face ❤️</p></div>
+<div class="card"><img src="photo4.jpg"><p>Looking like sunshine in human form ☀️✨</p></div>
+<div class="card"><img src="photo5.jpg"><p>Absolutely stunning, as always 💖</p></div>
+</div>
+
+<div class="message">
+<h2>💌 A Message For You</h2>
+<p>
+Happy Birthday Areeba ❤️<br><br>
+May Allah bless you with happiness, success, good health and countless reasons to smile.
+Keep shining, keep smiling, and stay the amazing person you are. ✨🌸
+</p>
+</div>
+
+<div class="final">
+❤️ Some people make the world brighter just by being in it. You're one of them, Areeba ❤️✨
+</div>
+
+<script>
+for(let i=0;i<30;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.animationDelay=(Math.random()*8)+'s';
+document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
